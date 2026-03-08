@@ -1,0 +1,15 @@
+Melanoma PBMC samples at baseline (time=0) treated with miraclib
+
+Samples per project:
+  prj1: 384
+  prj3: 272
+
+Subjects by response:
+  no: 325
+  yes: 331
+
+Subjects by sex:
+  F: 312
+  M: 344
+
+Average B cell count for melanoma males (responders at time=0): 10401.28
